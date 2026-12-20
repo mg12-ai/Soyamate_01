@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page not found</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui;max-width:480px;margin:15vh auto;padding:16px;text-align:center}a{color:#0b5fff}</style></head>
+<body><h1>Page not found</h1><p><a id="home" href="./">Go to PipeConnect</a></p>
+<script>
+// Works for project sites (user.github.io/repo/): link to the repo root, not the domain root
+var p=location.pathname.split('/').filter(Boolean);
+if(location.hostname.endsWith('github.io')&&p.length)document.getElementById('home').href='/'+p[0]+'/';
+</script></body></html>
